@@ -3,8 +3,8 @@
 package contracts
 
 import (
-	config "github.com/goravel/framework/contracts/config"
-	contracts "github.com/goravel/postgres/contracts"
+	config "github.com/rusmanplatd/goravelframework/contracts/config"
+	contracts "github.com/rusmanplatd/goravelpostgres/contracts"
 
 	mock "github.com/stretchr/testify/mock"
 )

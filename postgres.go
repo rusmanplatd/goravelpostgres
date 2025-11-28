@@ -3,13 +3,13 @@ package postgres
 import (
 	"fmt"
 
-	"github.com/goravel/framework/contracts/config"
-	"github.com/goravel/framework/contracts/database"
-	"github.com/goravel/framework/contracts/database/driver"
-	"github.com/goravel/framework/contracts/log"
-	"github.com/goravel/framework/contracts/testing/docker"
-	"github.com/goravel/framework/errors"
-	"github.com/goravel/postgres/contracts"
+	"github.com/rusmanplatd/goravelframework/contracts/config"
+	"github.com/rusmanplatd/goravelframework/contracts/database"
+	"github.com/rusmanplatd/goravelframework/contracts/database/driver"
+	"github.com/rusmanplatd/goravelframework/contracts/log"
+	"github.com/rusmanplatd/goravelframework/contracts/testing/docker"
+	"github.com/rusmanplatd/goravelframework/errors"
+	"github.com/rusmanplatd/goravelpostgres/contracts"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )

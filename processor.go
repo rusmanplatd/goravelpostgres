@@ -3,8 +3,8 @@ package postgres
 import (
 	"strings"
 
-	"github.com/goravel/framework/contracts/database/driver"
-	"github.com/goravel/framework/support/str"
+	"github.com/rusmanplatd/goravelframework/contracts/database/driver"
+	"github.com/rusmanplatd/goravelframework/support/str"
 	"github.com/spf13/cast"
 )
 

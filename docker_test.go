@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/goravel/framework/mocks/config"
+	"github.com/rusmanplatd/goravelframework/mocks/config"
 	"github.com/stretchr/testify/suite"
 
-	"github.com/goravel/postgres/contracts"
+	"github.com/rusmanplatd/goravelpostgres/contracts"
 )
 
 type DockerTestSuite struct {

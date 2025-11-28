@@ -3,9 +3,9 @@ package postgres
 import (
 	"fmt"
 
-	"github.com/goravel/framework/contracts/config"
+	"github.com/rusmanplatd/goravelframework/contracts/config"
 
-	"github.com/goravel/postgres/contracts"
+	"github.com/rusmanplatd/goravelpostgres/contracts"
 )
 
 type Config struct {

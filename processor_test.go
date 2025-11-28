@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/suite"
 
-	"github.com/goravel/framework/contracts/database/driver"
+	"github.com/rusmanplatd/goravelframework/contracts/database/driver"
 )
 
 type ProcessorTestSuite struct {

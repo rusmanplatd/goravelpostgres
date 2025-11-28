@@ -3,9 +3,9 @@ package facades
 import (
 	"fmt"
 
-	"github.com/goravel/framework/contracts/database/driver"
+	"github.com/rusmanplatd/goravelframework/contracts/database/driver"
 
-	"github.com/goravel/postgres"
+	postgres "github.com/rusmanplatd/goravelpostgres"
 )
 
 func Postgres(connection string) (driver.Driver, error) {

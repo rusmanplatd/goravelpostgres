@@ -9,11 +9,11 @@ import (
 	"strings"
 
 	sq "github.com/Masterminds/squirrel"
-	"github.com/goravel/framework/contracts/database/driver"
-	databasedb "github.com/goravel/framework/database/db"
-	"github.com/goravel/framework/database/schema"
-	"github.com/goravel/framework/errors"
-	"github.com/goravel/framework/support/collect"
+	"github.com/rusmanplatd/goravelframework/contracts/database/driver"
+	databasedb "github.com/rusmanplatd/goravelframework/database/db"
+	"github.com/rusmanplatd/goravelframework/database/schema"
+	"github.com/rusmanplatd/goravelframework/errors"
+	"github.com/rusmanplatd/goravelframework/support/collect"
 	"github.com/spf13/cast"
 	"gorm.io/gorm/clause"
 )

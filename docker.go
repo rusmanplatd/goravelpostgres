@@ -5,15 +5,15 @@ import (
 	"strconv"
 	"time"
 
-	contractsdocker "github.com/goravel/framework/contracts/testing/docker"
-	"github.com/goravel/framework/support/color"
-	supportdocker "github.com/goravel/framework/support/docker"
-	testingdocker "github.com/goravel/framework/testing/docker"
+	contractsdocker "github.com/rusmanplatd/goravelframework/contracts/testing/docker"
+	"github.com/rusmanplatd/goravelframework/support/color"
+	supportdocker "github.com/rusmanplatd/goravelframework/support/docker"
+	testingdocker "github.com/rusmanplatd/goravelframework/testing/docker"
 	"github.com/spf13/cast"
 	"gorm.io/driver/postgres"
 	gormio "gorm.io/gorm"
 
-	"github.com/goravel/postgres/contracts"
+	"github.com/rusmanplatd/goravelpostgres/contracts"
 )
 
 type Docker struct {

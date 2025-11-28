@@ -7,8 +7,8 @@ import (
 
 	"github.com/stretchr/testify/suite"
 
-	mocksconfig "github.com/goravel/framework/mocks/config"
-	"github.com/goravel/postgres/contracts"
+	mocksconfig "github.com/rusmanplatd/goravelframework/mocks/config"
+	"github.com/rusmanplatd/goravelpostgres/contracts"
 )
 
 type ConfigTestSuite struct {
